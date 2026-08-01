@@ -12,3 +12,8 @@ Hello from master
 
 Hello from experiment
 
+Learning git stash
+
+Learning git stash again
+
+Learning pull requests
